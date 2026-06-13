@@ -1,0 +1,40 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+    <main class="game-container">
+        <section class="game-header">
+            <p class="eyebrow">Classic Game</p>
+            <h1>Tic Tac Toe</h1>
+            <p class="subtitle">Take turns placing marks. First player to connect three wins.</p>
+        </section>
+
+        <section class="game-panel">
+            <div class="game-board">
+                <button class="cell" type="button" data-index="0"></button>
+                <button class="cell" type="button" data-index="1"></button>
+                <button class="cell" type="button" data-index="2"></button>
+                <button class="cell" type="button" data-index="3"></button>
+                <button class="cell" type="button" data-index="4"></button>
+                <button class="cell" type="button" data-index="5"></button>
+                <button class="cell" type="button" data-index="6"></button>
+                <button class="cell" type="button" data-index="7"></button>
+                <button class="cell" type="button" data-index="8"></button>
+            </div>
+
+            <div class="game-footer">
+                <h2 id="status">Player X's Turn</h2>
+                <button class="restart-button" onclick="resetGame()">Restart Game</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="{% static 'script.js' %}"></script>
+</body>
+</html>
